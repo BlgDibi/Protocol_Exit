@@ -135,7 +135,6 @@ public class BoxInventory : MonoBehaviour
         }
     }
 
-    // Egyszerű if-else a kérdőjel (?) helyett
     public SulyDobozData GetFirstBox()
     {
         if (HasAnyBox() == true)

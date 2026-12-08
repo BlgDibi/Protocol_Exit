@@ -15,7 +15,6 @@ public class LoadCharachterOutfit : MonoBehaviour
 
     void Start()
     {
-        // --- TESZT ÜZENET A CONSOLE-BA ---
         Debug.Log("PÁLYA BETÖLTVE! A SaveSystem-ben lévõ név jelenleg: '" + SaveSystem.PlayerName + "'");
 
         int savedSkin = SaveSystem.SelectedSkinIndex;
