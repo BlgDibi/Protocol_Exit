@@ -22,17 +22,6 @@ public class GameEvents : MonoBehaviour
         SaveSystem.SlotToSaveAfterLoad = -1;
     }
 
-
-    public static GameEvents instance;
-
-    public DialogueEvents dialogueEvents;
-
-    private void Awake()
-    {
-
-        instance = this;
-
-        dialogueEvents = new DialogueEvents();
-    }
+       
 }
 
